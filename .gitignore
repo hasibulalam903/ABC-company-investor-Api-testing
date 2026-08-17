@@ -1,0 +1,34 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build output
+bin/
+obj/
+
+# ASP.NET temporary files
+App_Data/*.mdf
+App_Data/*.ldf
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+.vs/ 
+packages/ 
+# Visual Studio
+.vs/
+
+# NuGet packages
+packages/
+
+# Build output
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
